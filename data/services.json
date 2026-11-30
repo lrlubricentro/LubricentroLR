@@ -56462,5 +56462,40 @@
       "currentKm": "76500",
       "proximoKm": "86000"
     }
+  ],
+  "AF120XF": [
+    {
+      "id": "svc-1796039271920-3982",
+      "cliente": "TERRITORY",
+      "telefono": "",
+      "model": "TERRITORY",
+      "checklist": {
+        "aceite": "ELAION AURO FE 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: ELAION AURO FE 5W30 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-11-20",
+      "currentKm": "90000",
+      "proximoKm": "100000"
+    }
   ]
 }
