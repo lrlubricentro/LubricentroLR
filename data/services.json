@@ -27095,6 +27095,39 @@
   ],
   "AE421XG": [
     {
+      "id": "svc-1796039028987-3549",
+      "cliente": "CHUKY",
+      "telefono": "",
+      "model": "BOXER",
+      "checklist": {
+        "aceite": "TOTAL QUARTZ 9000",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "A3",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: TOTAL QUARTZ 9000 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen | Detalle: A3",
+      "fechaService": "2026-11-17",
+      "currentKm": "204300",
+      "proximoKm": "214000"
+    },
+    {
       "id": "svc-1784207208624-5161",
       "cliente": "CHUKY",
       "telefono": "",
