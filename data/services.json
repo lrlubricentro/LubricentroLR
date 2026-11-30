@@ -56497,5 +56497,40 @@
       "currentKm": "90000",
       "proximoKm": "100000"
     }
+  ],
+  "AF190GP": [
+    {
+      "id": "svc-1796039326772-6005",
+      "cliente": "C4 CACTUS",
+      "telefono": "",
+      "model": "C4 CACTUS",
+      "checklist": {
+        "aceite": "TOTAL QUARTZ INEO 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: TOTAL QUARTZ INEO 5W30 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-11-20",
+      "currentKm": "54500",
+      "proximoKm": "64000"
+    }
   ]
 }
