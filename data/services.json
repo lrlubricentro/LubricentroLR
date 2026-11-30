@@ -56567,5 +56567,40 @@
       "currentKm": "176300",
       "proximoKm": "186000"
     }
+  ],
+  "AF249XN": [
+    {
+      "id": "svc-1796042031020-9092",
+      "cliente": "MOBI",
+      "telefono": "",
+      "model": "MOBI",
+      "checklist": {
+        "aceite": "SHELL HEIX ULTRA 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: SHELL HEIX ULTRA 5W30 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-11-28",
+      "currentKm": "52400",
+      "proximoKm": "62000"
+    }
   ]
 }
