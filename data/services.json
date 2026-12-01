@@ -13606,6 +13606,39 @@
   ],
   "AD417AL": [
     {
+      "id": "svc-1796124791074-4719",
+      "cliente": "KANGOO",
+      "telefono": "",
+      "model": "KANGOO",
+      "checklist": {
+        "aceite": "ELF EVOLUTION 900",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "A3",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: ELF EVOLUTION 900 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen | Detalle: A3",
+      "fechaService": "2026-11-21",
+      "currentKm": "264000",
+      "proximoKm": "274000"
+    },
+    {
       "id": "svc-1781034533768-5666",
       "cliente": "KANGOO",
       "telefono": "",
