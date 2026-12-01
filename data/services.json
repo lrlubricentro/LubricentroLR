@@ -57510,5 +57510,40 @@
       "currentKm": "198500",
       "proximoKm": "208000"
     }
+  ],
+  "GRE589": [
+    {
+      "id": "svc-1796147634137-7063",
+      "cliente": "A4",
+      "telefono": "",
+      "model": "A4",
+      "checklist": {
+        "aceite": "ELAION F50",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: ELAION F50 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-11-24",
+      "currentKm": "270900",
+      "proximoKm": "280000"
+    }
   ]
 }
