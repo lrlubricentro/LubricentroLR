@@ -57230,5 +57230,40 @@
       "currentKm": "82500",
       "proximoKm": "92000"
     }
+  ],
+  "AA457JY": [
+    {
+      "id": "svc-1796125011914-7674",
+      "cliente": "FOCUS",
+      "telefono": "",
+      "model": "FOCUS",
+      "checklist": {
+        "aceite": "ELAION AURO FE 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: ELAION AURO FE 5W30 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-11-24",
+      "currentKm": "107500",
+      "proximoKm": "117000"
+    }
   ]
 }
