@@ -57405,5 +57405,40 @@
       "currentKm": "129500",
       "proximoKm": "139000"
     }
+  ],
+  "AE329GU": [
+    {
+      "id": "svc-1796145464664-8333",
+      "cliente": "VENTO",
+      "telefono": "",
+      "model": "VENTO",
+      "checklist": {
+        "aceite": "SHELL HELIX ULTRA 5W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "si",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: SHELL HELIX ULTRA 5W40 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen, Cambio Liquido Freno",
+      "fechaService": "2026-11-24",
+      "currentKm": "56400",
+      "proximoKm": "66000"
+    }
   ]
 }
