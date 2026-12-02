@@ -57685,5 +57685,40 @@
       "currentKm": "62400",
       "proximoKm": "72000"
     }
+  ],
+  "OEF253": [
+    {
+      "id": "svc-1796209784058-2162",
+      "cliente": "SOUL",
+      "telefono": "",
+      "model": "SOUL",
+      "checklist": {
+        "aceite": "SHELL HELIX HX7 10W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "CAMBIO ACEITE DE CAJA AT",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "si",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "si",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: SHELL HELIX HX7 10W40 | Checks SI: Filtro de Aceite, Caja Velocidad, Filtro de Aire, Filtro Polen, Cambio Liquido Refrigerante | Detalle: CAMBIO ACEITE DE CAJA AT",
+      "fechaService": "2026-11-26",
+      "currentKm": "129500",
+      "proximoKm": "139000"
+    }
   ]
 }
