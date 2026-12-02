@@ -57755,5 +57755,40 @@
       "currentKm": "105500",
       "proximoKm": "115000"
     }
+  ],
+  "DYA832": [
+    {
+      "id": "svc-1796209887506-7184",
+      "cliente": "ROVER 25",
+      "telefono": "",
+      "model": "ROVER 25",
+      "checklist": {
+        "aceite": "SHELL HELIX HX7 10W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: SHELL HELIX HX7 10W40 | Checks SI: Filtro de Aceite, Filtro de Aire",
+      "fechaService": "2026-12-26",
+      "currentKm": "165000",
+      "proximoKm": "175000"
+    }
   ]
 }
