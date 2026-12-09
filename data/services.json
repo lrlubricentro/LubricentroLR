@@ -9648,6 +9648,39 @@
   ],
   "AC099BP": [
     {
+      "id": "svc-1796846720636-640",
+      "cliente": "AMAROK",
+      "telefono": "",
+      "model": "AMAROK",
+      "checklist": {
+        "aceite": "SHELL HELIX ULTRA 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: SHELL HELIX ULTRA 5W30 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-04",
+      "currentKm": "162800",
+      "proximoKm": "173000"
+    },
+    {
       "id": "svc-1780003419674-9587",
       "cliente": "AMAROK",
       "telefono": "",
