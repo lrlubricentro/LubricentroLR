@@ -58552,5 +58552,40 @@
       "currentKm": "56700",
       "proximoKm": "66000"
     }
+  ],
+  "MNE096": [
+    {
+      "id": "svc-1796846675774-9375",
+      "cliente": "GOL TREND",
+      "telefono": "",
+      "model": "GOL TREND",
+      "checklist": {
+        "aceite": "VALVOLINE 20W50",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: VALVOLINE 20W50 | Checks SI: Filtro de Aceite, Filtro de Aire",
+      "fechaService": "2026-12-04",
+      "currentKm": "167400",
+      "proximoKm": "177000"
+    }
   ]
 }
