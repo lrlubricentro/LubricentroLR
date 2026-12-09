@@ -1383,6 +1383,39 @@
   ],
   "AC897FW": [
     {
+      "id": "svc-1796846421836-9853",
+      "cliente": "TOMAS",
+      "telefono": "",
+      "model": "HILUX",
+      "checklist": {
+        "aceite": "VALVOLINE ADVANCED 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: VALVOLINE ADVANCED 5W30 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-05",
+      "currentKm": "248200",
+      "proximoKm": "258000"
+    },
+    {
       "id": "svc-1786728100659-6342",
       "cliente": "TOMAS",
       "telefono": "",
