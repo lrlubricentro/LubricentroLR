@@ -58381,5 +58381,40 @@
       "currentKm": "86700",
       "proximoKm": "96000"
     }
+  ],
+  "LGX616": [
+    {
+      "id": "svc-1796846301118-8180",
+      "cliente": "408",
+      "telefono": "",
+      "model": "408",
+      "checklist": {
+        "aceite": "TOTAL QUARTZ INEO 0W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: TOTAL QUARTZ INEO 0W30 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-05",
+      "currentKm": "114500",
+      "proximoKm": "124000"
+    }
   ]
 }
