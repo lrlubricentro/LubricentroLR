@@ -58795,5 +58795,40 @@
       "currentKm": "75700",
       "proximoKm": "85000"
     }
+  ],
+  "JIM808": [
+    {
+      "id": "svc-1796901047352-4214",
+      "cliente": "AVEO",
+      "telefono": "",
+      "model": "AVEO",
+      "checklist": {
+        "aceite": "SHELL HELIX HX7",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: SHELL HELIX HX7 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-11-27",
+      "currentKm": "117800",
+      "proximoKm": "127000"
+    }
   ]
 }
