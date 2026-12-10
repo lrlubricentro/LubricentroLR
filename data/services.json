@@ -58933,5 +58933,40 @@
       "currentKm": "22400",
       "proximoKm": "32000"
     }
+  ],
+  "OIC289": [
+    {
+      "id": "svc-1796901425140-677",
+      "cliente": "AMAROK",
+      "telefono": "",
+      "model": "AMAROK",
+      "checklist": {
+        "aceite": "SHELL HELIX HX8 5W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: SHELL HELIX HX8 5W40 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-11-27",
+      "currentKm": "250400",
+      "proximoKm": "260000"
+    }
   ]
 }
