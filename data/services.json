@@ -59139,5 +59139,40 @@
       "currentKm": "146000",
       "proximoKm": "156000"
     }
+  ],
+  "CIM187": [
+    {
+      "id": "svc-1796902814581-7534",
+      "cliente": "106",
+      "telefono": "",
+      "model": "106",
+      "checklist": {
+        "aceite": "SHELL HELIX HX7 10W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: SHELL HELIX HX7 10W40 | Checks SI: Filtro de Aceite, Filtro de Aire",
+      "fechaService": "2026-11-30",
+      "currentKm": "98400",
+      "proximoKm": "108000"
+    }
   ]
 }
