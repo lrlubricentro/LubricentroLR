@@ -59482,6 +59482,39 @@
   ],
   "PBF948": [
     {
+      "id": "svc-1797009065204-5931",
+      "cliente": "PATRICIO",
+      "telefono": "",
+      "model": "AMAROK",
+      "checklist": {
+        "aceite": "SHELL HELIX ULTRA 5W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "A3",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: SHELL HELIX ULTRA 5W40 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen | Detalle: A3",
+      "fechaService": "2026-12-10",
+      "currentKm": "221800",
+      "proximoKm": "231000"
+    },
+    {
       "id": "svc-1796912824416-495",
       "cliente": "SEGURIDAD",
       "telefono": "",
