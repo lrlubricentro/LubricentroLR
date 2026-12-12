@@ -9716,6 +9716,39 @@
   ],
   "AE779UV": [
     {
+      "id": "svc-1797075257386-1852",
+      "cliente": "RENEGADE",
+      "telefono": "",
+      "model": "RENEGADE",
+      "checklist": {
+        "aceite": "SHELL HELIX ULTRA 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: SHELL HELIX ULTRA 5W30 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-11-30",
+      "currentKm": "122400",
+      "proximoKm": "132000"
+    },
+    {
       "id": "svc-1780003489845-1202",
       "cliente": "RENEGADE",
       "telefono": "",
