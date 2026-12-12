@@ -60202,5 +60202,40 @@
       "currentKm": "180000",
       "proximoKm": "190000"
     }
+  ],
+  "AG890YS": [
+    {
+      "id": "svc-1797075736225-7013",
+      "cliente": "RENEGADE",
+      "telefono": "",
+      "model": "RENEGADE",
+      "checklist": {
+        "aceite": "VALVOLINE 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: VALVOLINE 5W30 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-09",
+      "currentKm": "18000",
+      "proximoKm": "28000"
+    }
   ]
 }
