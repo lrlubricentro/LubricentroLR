@@ -41321,6 +41321,39 @@
   ],
   "PIH806": [
     {
+      "id": "svc-1797075622697-669",
+      "cliente": "VOYAGE",
+      "telefono": "",
+      "model": "VOYAGE",
+      "checklist": {
+        "aceite": "SHELL HELIX HX7 10W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: SHELL HELIX HX7 10W40 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-09",
+      "currentKm": "247000",
+      "proximoKm": "257000"
+    },
+    {
       "id": "svc-1789559104178-9172",
       "cliente": "GASTON",
       "telefono": "",
