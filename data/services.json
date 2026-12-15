@@ -60824,5 +60824,40 @@
       "currentKm": "193300",
       "proximoKm": "203000"
     }
+  ],
+  "AE547QR": [
+    {
+      "id": "svc-1797334254776-144",
+      "cliente": "ECOSPORT",
+      "telefono": "",
+      "model": "ECOSPORT",
+      "checklist": {
+        "aceite": "ELAION AURO FE 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: ELAION AURO FE 5W30 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-02",
+      "currentKm": "45000",
+      "proximoKm": "55000"
+    }
   ]
 }
