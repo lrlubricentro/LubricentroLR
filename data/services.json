@@ -60550,5 +60550,40 @@
       "currentKm": "36700",
       "proximoKm": "46000"
     }
+  ],
+  "MJA307": [
+    {
+      "id": "svc-1797333851615-5576",
+      "cliente": "WRANGLER",
+      "telefono": "",
+      "model": "WRANGLER",
+      "checklist": {
+        "aceite": "VALVOLINE ADVANCED 5W20",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: VALVOLINE ADVANCED 5W20 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-01",
+      "currentKm": "93200",
+      "proximoKm": "103000"
+    }
   ]
 }
