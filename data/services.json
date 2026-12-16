@@ -61034,5 +61034,40 @@
       "currentKm": "74800",
       "proximoKm": "84000"
     }
+  ],
+  "LHH239": [
+    {
+      "id": "svc-1797421523395-3453",
+      "cliente": "408",
+      "telefono": "",
+      "model": "408",
+      "checklist": {
+        "aceite": "ELAION FS 540",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: ELAION FS 540 | Checks SI: Filtro de Aceite, Filtro de Aire",
+      "fechaService": "2026-12-02",
+      "currentKm": "188200",
+      "proximoKm": "198000"
+    }
   ]
 }
