@@ -61104,5 +61104,40 @@
       "currentKm": "90500",
       "proximoKm": "100000"
     }
+  ],
+  "AH104UQ": [
+    {
+      "id": "svc-1797421631524-651",
+      "cliente": "DIEGO",
+      "telefono": "",
+      "model": "KANGOO",
+      "checklist": {
+        "aceite": "CASTROL STOP START 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: CASTROL STOP START 5W30 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-03",
+      "currentKm": "10000",
+      "proximoKm": "20000"
+    }
   ]
 }
