@@ -61347,5 +61347,40 @@
       "currentKm": "241500",
       "proximoKm": "251000"
     }
+  ],
+  "AF600ZE": [
+    {
+      "id": "svc-1797507656188-365",
+      "cliente": "208",
+      "telefono": "",
+      "model": "208",
+      "checklist": {
+        "aceite": "TOTAL QUARTZ INEO 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "LIMPIA INYECTORES",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "si",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: TOTAL QUARTZ INEO 5W30 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen, Cambio Liquido Refrigerante | Aditivo Combustible: LIMPIA INYECTORES",
+      "fechaService": "2026-12-03",
+      "currentKm": "23500",
+      "proximoKm": "33000"
+    }
   ]
 }
