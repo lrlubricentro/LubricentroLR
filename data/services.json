@@ -61998,5 +61998,40 @@
       "currentKm": "135000",
       "proximoKm": "145000"
     }
+  ],
+  "FTE925": [
+    {
+      "id": "svc-1797544250317-3379",
+      "cliente": "POLO",
+      "telefono": "",
+      "model": "POLO",
+      "checklist": {
+        "aceite": "ELAION TS 10W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: ELAION TS 10W40 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire",
+      "fechaService": "2026-12-12",
+      "currentKm": "279000",
+      "proximoKm": "289000"
+    }
   ]
 }
