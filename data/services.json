@@ -61485,5 +61485,40 @@
       "currentKm": "213600",
       "proximoKm": "223000"
     }
+  ],
+  "NDW173": [
+    {
+      "id": "svc-1797508006068-5216",
+      "cliente": "VENTO",
+      "telefono": "",
+      "model": "VENTO",
+      "checklist": {
+        "aceite": "VALVOLINE ADVANCED 5W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: VALVOLINE ADVANCED 5W40 | Checks SI: Filtro de Aceite, Filtro de Aire",
+      "fechaService": "2026-12-03",
+      "currentKm": "208000",
+      "proximoKm": "218000"
+    }
   ]
 }
