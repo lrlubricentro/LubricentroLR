@@ -61588,5 +61588,40 @@
       "currentKm": "11111",
       "proximoKm": "11112"
     }
+  ],
+  "AG579LW": [
+    {
+      "id": "svc-1797512274052-6943",
+      "cliente": "KANGOO",
+      "telefono": "",
+      "model": "KANGOO",
+      "checklist": {
+        "aceite": "CASTROL MAGNATEC 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: CASTROL MAGNATEC 5W30 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-04",
+      "currentKm": "50100",
+      "proximoKm": "60000"
+    }
   ]
 }
