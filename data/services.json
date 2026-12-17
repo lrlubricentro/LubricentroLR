@@ -61312,5 +61312,40 @@
       "currentKm": "58200",
       "proximoKm": "68000"
     }
+  ],
+  "NFN011": [
+    {
+      "id": "svc-1797507593668-3769",
+      "cliente": "DOBLO",
+      "telefono": "",
+      "model": "DOBLO",
+      "checklist": {
+        "aceite": "SHELL HELIX ULTRA 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: SHELL HELIX ULTRA 5W30 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-03",
+      "currentKm": "241500",
+      "proximoKm": "251000"
+    }
   ]
 }
