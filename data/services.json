@@ -61172,5 +61172,40 @@
       "currentKm": "10000",
       "proximoKm": "20000"
     }
+  ],
+  "JZG496": [
+    {
+      "id": "svc-1797506849732-2073",
+      "cliente": "VOYAGE",
+      "telefono": "",
+      "model": "VOYAGE",
+      "checklist": {
+        "aceite": "ELAION TS 10W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: ELAION TS 10W40 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-03",
+      "currentKm": "210000",
+      "proximoKm": "220000"
+    }
   ]
 }
