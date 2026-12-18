@@ -62136,5 +62136,40 @@
       "currentKm": "163200",
       "proximoKm": "173000"
     }
+  ],
+  "AC177KN": [
+    {
+      "id": "svc-1797619303332-26",
+      "cliente": "RANGER",
+      "telefono": "",
+      "model": "RANGER",
+      "checklist": {
+        "aceite": "ELAION AURO FE 530",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: ELAION AURO FE 530 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-17",
+      "currentKm": "190200",
+      "proximoKm": "200000"
+    }
   ]
 }
