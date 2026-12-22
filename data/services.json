@@ -62449,5 +62449,40 @@
       "currentKm": "64500",
       "proximoKm": "74000"
     }
+  ],
+  "KUP561": [
+    {
+      "id": "svc-1797969745856-1433",
+      "cliente": "NORBERTO",
+      "telefono": "",
+      "model": "408",
+      "checklist": {
+        "aceite": "TOTAL QUARTZ 7000 10W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "",
+          "filtro-polen": "",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: TOTAL QUARTZ 7000 10W40 | Checks SI: Filtro de Aceite, Filtro de Combustible",
+      "fechaService": "2026-12-19",
+      "currentKm": "154100",
+      "proximoKm": "164000"
+    }
   ]
 }
