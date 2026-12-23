@@ -62896,5 +62896,40 @@
       "currentKm": "47001",
       "proximoKm": "57000"
     }
+  ],
+  "AC071TM": [
+    {
+      "id": "svc-1798025515065-3231",
+      "cliente": "LORENA",
+      "telefono": "",
+      "model": "C3",
+      "checklist": {
+        "aceite": "TOTAL QUARTZ INEO 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "LIMPIA INYECTORES",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: TOTAL QUARTZ INEO 5W30 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen | Aditivo Combustible: LIMPIA INYECTORES",
+      "fechaService": "2026-12-18",
+      "currentKm": "82100",
+      "proximoKm": "92000"
+    }
   ]
 }
