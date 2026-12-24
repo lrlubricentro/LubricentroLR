@@ -63691,5 +63691,40 @@
       "currentKm": "55200",
       "proximoKm": "65000"
     }
+  ],
+  "OTE641": [
+    {
+      "id": "svc-1798114553603-6848",
+      "cliente": "VOYAGE",
+      "telefono": "",
+      "model": "VOYAGE",
+      "checklist": {
+        "aceite": "MANNOL 10W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: MANNOL 10W40 | Checks SI: Filtro de Aceite, Filtro de Aire",
+      "fechaService": "2026-12-12",
+      "currentKm": "172000",
+      "proximoKm": "182000"
+    }
   ]
 }
