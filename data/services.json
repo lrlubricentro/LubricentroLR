@@ -22708,6 +22708,39 @@
   ],
   "AC201DT": [
     {
+      "id": "svc-1798111010133-5231",
+      "cliente": "208",
+      "telefono": "",
+      "model": "208",
+      "checklist": {
+        "aceite": "TOTAL QUARTZ 7000 10W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "si",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: TOTAL QUARTZ 7000 10W40 | Checks SI: Filtro de Aceite, Filtro de Combustible, Caja Velocidad, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-17",
+      "currentKm": "164300",
+      "proximoKm": "174000"
+    },
+    {
       "id": "svc-1782914762868-584",
       "cliente": "208",
       "telefono": "",
