@@ -20667,6 +20667,39 @@
   ],
   "AH122LP": [
     {
+      "id": "svc-1798111121374-1135",
+      "cliente": "KANGOO",
+      "telefono": "",
+      "model": "KANGOO",
+      "checklist": {
+        "aceite": "CASTROL MAGNATEC 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: CASTROL MAGNATEC 5W30 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-11",
+      "currentKm": "50000",
+      "proximoKm": "60000"
+    },
+    {
       "id": "svc-1781734470116-2230",
       "cliente": "RODRIGO",
       "telefono": "",
