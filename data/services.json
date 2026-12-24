@@ -19079,6 +19079,39 @@
   ],
   "AA944MY": [
     {
+      "id": "svc-1798110892893-2724",
+      "cliente": "C3 AIRCROSS",
+      "telefono": "",
+      "model": "C3 AIRCROSS",
+      "checklist": {
+        "aceite": "TOTAL QUARTZ INEO 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "si",
+          "diferencial-trasero": "",
+          "filtro-aire": "",
+          "filtro-polen": "",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: TOTAL QUARTZ INEO 5W30 | Checks SI: Filtro de Aceite, Caja Velocidad",
+      "fechaService": "2026-12-17",
+      "currentKm": "247000",
+      "proximoKm": "257000"
+    },
+    {
       "id": "svc-1781648303886-5239",
       "cliente": "C3",
       "telefono": "",
