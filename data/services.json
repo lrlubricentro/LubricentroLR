@@ -63586,5 +63586,40 @@
       "currentKm": "191300",
       "proximoKm": "201000"
     }
+  ],
+  "GBQ193": [
+    {
+      "id": "svc-1798111318550-3536",
+      "cliente": "PALIO",
+      "telefono": "",
+      "model": "PALIO",
+      "checklist": {
+        "aceite": "SELNIA K 15W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: SELNIA K 15W40 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-12",
+      "currentKm": "0111111",
+      "proximoKm": "11111111"
+    }
   ]
 }
