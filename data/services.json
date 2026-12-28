@@ -63897,5 +63897,40 @@
       "currentKm": "157600",
       "proximoKm": "167000"
     }
+  ],
+  "AH045EG": [
+    {
+      "id": "svc-1798457583657-3940",
+      "cliente": "CRONOS",
+      "telefono": "",
+      "model": "CRONOS",
+      "checklist": {
+        "aceite": "VALVOLINE 0W20",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: VALVOLINE 0W20 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-14",
+      "currentKm": "138500",
+      "proximoKm": "148000"
+    }
   ]
 }
