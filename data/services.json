@@ -64484,5 +64484,40 @@
       "currentKm": "20300",
       "proximoKm": "30000"
     }
+  ],
+  "AC110SV": [
+    {
+      "id": "svc-1798542636853-9634",
+      "cliente": "DUSTER",
+      "telefono": "",
+      "model": "DUSTER",
+      "checklist": {
+        "aceite": "ELF EVOLUTION 700 10W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: ELF EVOLUTION 700 10W40 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-15",
+      "currentKm": "132300",
+      "proximoKm": "142000"
+    }
   ]
 }
