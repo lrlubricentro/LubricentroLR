@@ -33587,6 +33587,39 @@
   ],
   "AC347MN": [
     {
+      "id": "svc-1798540842180-4214",
+      "cliente": "RANGER",
+      "telefono": "",
+      "model": "RANGER",
+      "checklist": {
+        "aceite": "ELAION AURO FE 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "A3",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: ELAION AURO FE 5W30 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen | Detalle: A3",
+      "fechaService": "2026-12-14",
+      "currentKm": "208300",
+      "proximoKm": "218000"
+    },
+    {
       "id": "svc-1786621177213-5441",
       "cliente": "AGUSTINA",
       "telefono": "",
