@@ -8703,6 +8703,39 @@
   ],
   "AF813AJ": [
     {
+      "id": "svc-1798540787772-8979",
+      "cliente": "CRONOS",
+      "telefono": "",
+      "model": "CRONOS",
+      "checklist": {
+        "aceite": "SELENIA PURE ENERGY 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: SELENIA PURE ENERGY 5W30 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-14",
+      "currentKm": "233800",
+      "proximoKm": "244000"
+    },
+    {
       "id": "svc-1792518345455-8058",
       "cliente": "CRONOS",
       "telefono": "",
