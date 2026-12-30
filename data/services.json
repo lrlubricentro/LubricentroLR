@@ -65769,5 +65769,40 @@
       "currentKm": "31900",
       "proximoKm": "41000"
     }
+  ],
+  "AB277FF": [
+    {
+      "id": "svc-1798636852722-5975",
+      "cliente": "CRUZE",
+      "telefono": "",
+      "model": "CRUZE",
+      "checklist": {
+        "aceite": "ELAION AURO D1 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "si",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: ELAION AURO D1 5W30 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen, Cambio Bujias",
+      "fechaService": "2026-12-21",
+      "currentKm": "71600",
+      "proximoKm": "81000"
+    }
   ]
 }
