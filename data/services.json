@@ -65244,5 +65244,40 @@
       "currentKm": "16000",
       "proximoKm": "26000"
     }
+  ],
+  "AC255XH": [
+    {
+      "id": "svc-1798630023040-6739",
+      "cliente": "PASSAT",
+      "telefono": "",
+      "model": "PASSAT",
+      "checklist": {
+        "aceite": "SHELL HELIX ULTRA 5W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: SHELL HELIX ULTRA 5W40 | Checks SI: Filtro de Aceite, Filtro Polen",
+      "fechaService": "2026-12-16",
+      "currentKm": "121500",
+      "proximoKm": "131000"
+    }
   ]
 }
