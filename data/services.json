@@ -34526,6 +34526,39 @@
   ],
   "OKX974": [
     {
+      "id": "svc-1798629232222-8556",
+      "cliente": "PARTNER",
+      "telefono": "",
+      "model": "PARTNER",
+      "checklist": {
+        "aceite": "MANNOL EXTREME 5W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "A3",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "si",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: MANNOL EXTREME 5W40 | Checks SI: Filtro de Aceite, Filtro de Combustible, Filtro de Aire, Filtro Polen | Detalle: A3",
+      "fechaService": "2026-12-16",
+      "currentKm": "182200",
+      "proximoKm": "192000"
+    },
+    {
       "id": "svc-1786727900192-1361",
       "cliente": "PARTNER",
       "telefono": "",
