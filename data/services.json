@@ -24671,6 +24671,39 @@
   ],
   "LUK785": [
     {
+      "id": "svc-1798637040066-4827",
+      "cliente": "CIVIC",
+      "telefono": "",
+      "model": "CIVIC",
+      "checklist": {
+        "aceite": "CASTROL EDGE 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: CASTROL EDGE 5W30 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-21",
+      "currentKm": "260600",
+      "proximoKm": "270000"
+    },
+    {
       "id": "svc-1783165703514-9652",
       "cliente": "CIVIC",
       "telefono": "",
