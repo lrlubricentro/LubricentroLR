@@ -7391,6 +7391,39 @@
   ],
   "ETV004": [
     {
+      "id": "svc-1798628700838-3144",
+      "cliente": "ECOSPORT",
+      "telefono": "",
+      "model": "ECOSPORT",
+      "checklist": {
+        "aceite": "MOTUL 8100 5W30",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: MOTUL 8100 5W30 | Checks SI: Filtro de Aceite, Filtro de Aire",
+      "fechaService": "2026-12-15",
+      "currentKm": "74300",
+      "proximoKm": "84000"
+    },
+    {
       "id": "svc-1778587805743-2614",
       "cliente": "ECOSPORT",
       "telefono": "",
