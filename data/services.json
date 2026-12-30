@@ -64692,5 +64692,40 @@
       "currentKm": "169000",
       "proximoKm": "179000"
     }
+  ],
+  "NOG282": [
+    {
+      "id": "svc-1798628768033-1574",
+      "cliente": "GOL",
+      "telefono": "",
+      "model": "GOL",
+      "checklist": {
+        "aceite": "SHELL HELIX HX7 10W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: SHELL HELIX HX7 10W40 | Checks SI: Filtro de Aceite, Filtro de Aire",
+      "fechaService": "2026-12-15",
+      "currentKm": "122600",
+      "proximoKm": "132000"
+    }
   ]
 }
