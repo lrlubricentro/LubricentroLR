@@ -34561,6 +34561,39 @@
   ],
   "AB483CY": [
     {
+      "id": "svc-1798628828438-3212",
+      "cliente": "LOGAN",
+      "telefono": "",
+      "model": "LOGAN",
+      "checklist": {
+        "aceite": "ELAION TS 10W40",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: ELAION TS 10W40 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen",
+      "fechaService": "2026-12-15",
+      "currentKm": "233000",
+      "proximoKm": "243000"
+    },
+    {
       "id": "svc-1786727941261-4044",
       "cliente": "LOGAN",
       "telefono": "",
