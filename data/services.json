@@ -64554,5 +64554,40 @@
       "currentKm": "133300",
       "proximoKm": "143000"
     }
+  ],
+  "AA654WK": [
+    {
+      "id": "svc-1798628497552-5653",
+      "cliente": "JOURNEY",
+      "telefono": "",
+      "model": "JOURNEY",
+      "checklist": {
+        "aceite": "VALVOLINE 5W20",
+        "aditivoCarter": "",
+        "aditivoTransmision": "",
+        "aditivoCombustible": "",
+        "detalle": "ESCOBILLAS",
+        "checks": {
+          "filtro-aceite": "si",
+          "filtro-combustible": "",
+          "caja-velocidad": "",
+          "diferencial-trasero": "",
+          "filtro-aire": "si",
+          "filtro-polen": "si",
+          "caja-transfer": "",
+          "diferencial-delantero": "",
+          "liquido-freno": "",
+          "bujias": "",
+          "bateria": "",
+          "liquido-refrigerante": "",
+          "engrase": "",
+          "liquido-hidraulico": ""
+        }
+      },
+      "trabajo": "Aceite: VALVOLINE 5W20 | Checks SI: Filtro de Aceite, Filtro de Aire, Filtro Polen | Detalle: ESCOBILLAS",
+      "fechaService": "2026-12-15",
+      "currentKm": "62100",
+      "proximoKm": "72000"
+    }
   ]
 }
